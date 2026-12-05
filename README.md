@@ -8,7 +8,7 @@ An agent is a model plus a harness: the rules, tools and context around it. The 
 
 | File | What it's for |
 |---|---|
-| `tmp.md` | The spec: the single source of truth for what you build, for whom, and by when |
+| `spec.md` | The spec: the single source of truth for what you build, for whom, and by when |
 | `AGENTS.md` | The map of the repo and its rules, read by the agent at the start of every session |
 | `CLAUDE.md` | Points Claude Code to `AGENTS.md` |
 | `RULES.md` | The 10 rules of thumb behind this template |
@@ -28,9 +28,9 @@ Made for Ubuntu 26, which ships bash and python3 (the hooks use both). You also 
 ## Use it in 5 steps
 
 1. On GitHub, click **Use this template**, name your repo, and clone it.
-2. Fill in `tmp.md`: the problem, the one person you build for, a date, the smallest live version, and what's out of scope.
+2. Fill in `spec.md`: the problem, the one person you build for, a date, the smallest live version, and what's out of scope.
 3. Run `claude` in the repo. It starts in plan mode: it reads and proposes, and changes nothing until you approve (Shift+Tab switches modes).
-4. Work one milestone at a time. Tick it in `tmp.md`, and update `AGENTS.md` and `docs/` in the same commit as the code.
+4. Work one milestone at a time. Tick it in `spec.md`, and update `AGENTS.md` and `docs/` in the same commit as the code.
 5. Ship the first milestone live within 7 days.
 
 ## License

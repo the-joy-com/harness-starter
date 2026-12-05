@@ -1,6 +1,6 @@
 # Pipelines by type of software
 
-The core is the same for every type: **discovery → spec (`tmp.md`) → smallest live version → use it yourself daily → next milestone.**
+The core is the same for every type: **discovery → spec (`spec.md`) → smallest live version → use it yourself daily → next milestone.**
 
 | Type | Sensible default | First milestone | Where AI breaks |
 |---|---|---|---|

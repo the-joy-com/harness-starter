@@ -5,12 +5,12 @@ For anyone, person or coding agent, opening this project for the first time. It 
 ## What the project is
 
 <!-- One paragraph, once M0 is done. Until then: -->
-A new project. What it is, for whom and by when is in `tmp.md`, the single source of truth.
+A new project. What it is, for whom and by when is in `spec.md`, the single source of truth.
 
 ## Stack
 
 <!-- Filled in at M0: language, framework, database, hosting. -->
-Not chosen yet (milestone M0 in `tmp.md`).
+Not chosen yet (milestone M0 in `spec.md`).
 
 ## Repository map
 
@@ -20,7 +20,7 @@ Not chosen yet (milestone M0 in `tmp.md`).
 .github/workflows/       check.yml: the AGENTS.md length check on every push
 docs/                    the details, one topic per file
 scripts/                 check-agents-md.sh
-tmp.md                   the spec and the milestones
+spec.md                  the spec and the milestones
 RULES.md                 the rules of thumb behind this setup
 ```
 
@@ -30,9 +30,9 @@ RULES.md                 the rules of thumb behind this setup
 
 ## Rules
 
-- Read `tmp.md` before proposing anything; work only on the current milestone.
+- Read `spec.md` before proposing anything; work only on the current milestone.
 - Propose a plan and wait for approval before changing files.
-- Update this file, `docs/` and `tmp.md` in the same commit as the code they describe.
+- Update this file, `docs/` and `spec.md` in the same commit as the code they describe.
 - A task is done when it was checked: a test passes, or a manual check is written down and done.
 - Small commits, one change each, with a message saying why.
 - Never read or print `.env`; secrets go in `.env`, their names in `.env.example`.

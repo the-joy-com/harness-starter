@@ -3,7 +3,7 @@
 1. One named user and a date, before writing any code.
 2. Ship a small live version first, then one milestone at a time.
 3. No rewriting and no new repo while the current milestone is open.
-4. One spec file (`tmp.md`) is the single source of truth, and it includes what's out of scope.
+4. One spec file (`spec.md`) is the single source of truth, and it includes what's out of scope.
 5. A short `AGENTS.md`: a map plus one rule per line.
 6. Plan mode before code.
 7. Docs change in the same commit as the code.
